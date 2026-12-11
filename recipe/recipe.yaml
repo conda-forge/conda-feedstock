@@ -1,8 +1,8 @@
 schema_version: 1
 
 context:
-  version: "26.10.0"
-  sha256: cdadec8b466b3441d16a13ef219cbe9b50a3dec9f7d02f8e63b3d1dacd290800
+  version: "26.11.0"
+  sha256: fcca0a764151694d3c79a51fda674b87decb654152b6e0a1b42bde447a245cb6
 
 package:
   name: conda
@@ -14,7 +14,7 @@ source:
   target_directory: conda-src
 
 build:
-  number: 1
+  number: 0
   script:
     content:
       # Prevents issues like https://github.com/conda-forge/conda-feedstock/issues/280
